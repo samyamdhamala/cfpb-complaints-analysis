@@ -1,0 +1,133 @@
+Rows: 1,246,475
+Duplicate complaint IDs: 0
+Date range: 2023-01-01 to 2025-12-31
+Sent to company BEFORE received: 0
+Lag days: median 0.0, max 544
+
+Blanks per column:
+date_received                        0
+product                              0
+sub_product                          5
+issue                                5
+sub_issue                       165786
+company                              0
+state                             6844
+submitted_via                        0
+date_sent_to_company                 0
+company_response_to_consumer         4
+timely_response                      0
+complaint_id                         0
+dtype: int64
+
+Timely response values:
+timely_response
+Yes    1217895
+No       28580
+Name: count, dtype: int64
+
+Company response values:
+company_response_to_consumer
+Closed with explanation            969997
+Closed with non-monetary relief    200288
+Closed with monetary relief         67724
+Untimely response                    8251
+In progress                           211
+NaN                                     4
+Name: count, dtype: int64
+
+Rows where sub_product or issue is blank:
+       complaint_id                      product sub_product issue
+257081      8550796  Checking or savings account         NaN   NaN
+276561      8698781  Checking or savings account         NaN   NaN
+277872      8698636  Checking or savings account         NaN   NaN
+281403      8719062  Checking or savings account         NaN   NaN
+316714      9038738  Checking or savings account         NaN   NaN
+
+Top 10 longest lags:
+        complaint_id                                    product  ... date_sent_to_company lag_days
+48356        7034054                            Debt collection  ...           2024-11-20      544
+442         13414852                               Student loan  ...           2026-09-15      495
+103594       7435202                               Student loan  ...           2024-12-05      472
+550227      11205601                                Credit card  ...           2026-03-09      446
+420         13850464                            Debt collection  ...           2026-08-03      427
+1204843      6489945  Payday loan, title loan, or personal loan  ...           2024-03-15      413
+36424        6936968  Payday loan, title loan, or personal loan  ...           2024-06-04      393
+33          18338189                            Debt collection  ...           2026-11-10      365
+778741      12989708                               Student loan  ...           2026-04-06      356
+778838      13005778                               Student loan  ...           2026-04-06      356
+
+[10 rows x 6 columns]
+
+Blank sub_issue share by product:
+product
+Money transfer, virtual currency, or money service         1.000
+Debt or credit management                                  1.000
+Payday loan, title loan, or personal loan                  0.888
+Payday loan, title loan, personal loan, or advance loan    0.883
+Mortgage                                                   0.217
+Prepaid card                                               0.107
+Credit card or prepaid card                                0.015
+Student loan                                               0.002
+Credit card                                                0.001
+Checking or savings account                                0.001
+Vehicle loan or lease                                      0.001
+Debt collection                                            0.000
+Name: sub_issue, dtype: float64
+
+Sub-products under the old combined card product:
+sub_product
+General-purpose credit card or charge card    28959
+Store credit card                              3582
+General-purpose prepaid card                   1459
+Government benefit card                         868
+Gift card                                       270
+Payroll card                                    166
+Student prepaid card                              6
+Name: count, dtype: int64
+
+Jan 2025 | Money transfer, virtual currency, or money service | top companies:
+company
+Block, Inc.                              30466
+Early Warning Services, LLC              16521
+JPMORGAN CHASE & CO.                       516
+BANK OF AMERICA, NATIONAL ASSOCIATION      358
+Paypal Holdings, Inc                       342
+Name: count, dtype: int64
+Jan 2025 | Money transfer, virtual currency, or money service | top issues:
+issue
+Other transaction problem                                 42521
+Fraud or scam                                              2363
+Unauthorized transactions or other transaction problem     1313
+Other service problem                                      1111
+Confusing or missing disclosures                           1096
+Name: count, dtype: int64
+
+Jan 2025 | Checking or savings account | top companies:
+company
+NAVY FEDERAL CREDIT UNION                7411
+CAPITAL ONE FINANCIAL CORPORATION        4759
+JPMORGAN CHASE & CO.                      893
+WELLS FARGO & COMPANY                     798
+BANK OF AMERICA, NATIONAL ASSOCIATION     613
+Name: count, dtype: int64
+Jan 2025 | Checking or savings account | top issues:
+issue
+Managing an account                                             8232
+Problem caused by your funds being low                          7570
+Problem with a lender or other company charging your account     959
+Closing an account                                               912
+Opening an account                                               655
+Name: count, dtype: int64
+
+Debt collection | top companies by year:
+date_received  date_received  company                               
+2023           2023           Resurgent Capital Services L.P.            3350
+                              Portfolio Recovery Associates, LLC         2657
+                              ENCORE CAPITAL GROUP INC.                  2647
+2024           2024           TRANSUNION INTERMEDIATE HOLDINGS, INC.    16568
+                              Experian Information Solutions Inc.       15671
+                              EQUIFAX, INC.                             14796
+2025           2025           EQUIFAX, INC.                             26438
+                              TRANSUNION INTERMEDIATE HOLDINGS, INC.    24424
+                              Experian Information Solutions Inc.       19779
+dtype: int64

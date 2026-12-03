@@ -1,0 +1,3 @@
+Source rows read: 19,556,230 (expected 19,556,230)
+Rows kept after filter: 1,246,475 (expected 1,246,475, CFPB site count)
+Columns: ['date_received', 'product', 'sub_product', 'issue', 'sub_issue', 'company', 'state', 'submitted_via', 'date_sent_to_company', 'company_response_to_consumer', 'timely_response', 'complaint_id']
